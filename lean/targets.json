@@ -24,6 +24,30 @@
           "value": "局部匹配判定轨线能否带着入射时的守恒值和切向余向量离开奇异边界。原时间下的渐近式定量刻画较小特征值的尖点和原法向动量的发散。"
         }
       },
+      "review": {
+        "boundary_cases": "Equal real eigenvalues are permitted in the incoming hypotheses. The endpoint is proved simple and finite. Tangential momentum can be zero. The phase limits and reciprocal clock derivative are taken in their stated punctured domains.",
+        "correspondence": {
+          "conclusion": "The conclusion gives a finite right endpoint, the simple wall data, incoming and unique outgoing germs with the same levels, asymptotic profiles and an exact time match for each signed lift.",
+          "correspondence": "The displayed Hamiltonian and integral equal the two coordinate functions used by the Lean vector field and level constraints. The limit filters, sign conditions, and uniqueness quantifiers agree with the frozen local formulation.",
+          "definitions": "The companion matrix, kinetic terms, ordered roots and signs of the potential terms come from §4.1 and §4.3. The signed fold, projection, rescaled Hamiltonian, and inverse clock specify the local continuation.",
+          "hypotheses": "A monic real quintic with five distinct real roots and c(0)>0 defines the rational potential. Each signed trajectory in the original real chart has a chosen time in a nonempty open interval and cofinally approaches the lower zero eigenvalue.",
+          "reviewer": "site-review-r8qm2ujqC22G4xgk41S6Yd8U5hLh0wSzGXkWioAyGXU",
+          "scope": "The object under review is local reflection at the lower zero eigenvalue in the real domain. Problem 20 on p. 33 independently asks about Camassa–Holm cuspon reconstruction and has its own scope.",
+          "source_statement": "Problem 16 on p. 32 asks what happens upon reaching λ₂=0 in the real case and conjectures billiard-like reflection. The submitted proposition gives a precise local real Hamiltonian reading conditional on cofinal wall approach."
+        },
+        "dependencies": "The explicit definitions and shapes match SimpleWallRegularization, ReverseAttachment and WallReflection. OriginalInput.problem16_real proves the frozen direction with broader polynomial hypotheses and the two local structure adapters transfer its fields.",
+        "domains": "The original real chart has nonzero z and nonnegative discriminant. The lift uses positive x, signed u and an open lift interval. Projection into physical time is imposed on the punctured image of the clock.",
+        "evidence": {
+          "audit_sha256": "e960b09b4f100e31346787fb59973ee1d4e92c8f27c3b75c5f09b8548a867ada",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3ed9ebb97089e7bf2361be3ee0839877368670c0dacd5413fed0789bb56a88a1"
+        },
+        "nonvacuity": "The real polynomial family is inhabited, including the monic product of s+1 through s+5. Open nonempty intervals are witnessed by s, and positive c(0) supplies both real initial normal momenta.",
+        "preparer": "site-publication-aaab017cf43ba00e9af34357eaa1dab611c1a2e3",
+        "reviewer": "site-review-r8qm2ujqC22G4xgk41S6Yd8U5hLh0wSzGXkWioAyGXU",
+        "source_sha256": "e4e9f1cd6185757f09f5d4966ab4279dda3609cef0a4f6a2238174979beee143",
+        "target_digest": "444f9fa3528c0315ecdda3e0a619cd069f6fc1579c1b5ebb96ac848d9ce4e3e5"
+      },
       "source": {
         "authors": [
           "Alexey V. Bolsinov",
@@ -36,7 +60,7 @@
         "revision": "aaab017cf43ba00e9af34357eaa1dab611c1a2e3",
         "sha256": "e4e9f1cd6185757f09f5d4966ab4279dda3609cef0a4f6a2238174979beee143"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "444f9fa3528c0315ecdda3e0a619cd069f6fc1579c1b5ebb96ac848d9ce4e3e5"
     }
   }
