@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-191008-683E-BKMProblem16LowerEigenvalueReflection",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does every such trajectory reflect locally when the lower eigenvalue reaches zero? In the following local formulation, is there a finite $T=\\sup I$ and $a>0$, $p\\in\\mathbb R$ such that as $t\\uparrow T$, $\\lambda_1\\to a$, $\\lambda_2\\to0$, and $p_1=-\\pi_w+\\lambda_2\\pi_z\\to p$, with $p^2/2+c(a)/a=aE-J$?\n\nFor $q>0$ sufficiently small, call a phase germ $\\zeta(q)$ an original side of sign $\\epsilon\\in\\{1,-1\\}$ at $(a,p)$ with levels $(E,J)$ if $z\\ne0$, $\\zeta'=\\epsilon X_H(\\zeta)$, $H(\\zeta)=E$, $F(\\zeta)=J$, and $((w,z),\\pi_w)\\to((-a,0),-p)$ as $q\\downarrow0$. The incoming germ $\\eta(T-q)$ should be an original side of sign $-\\sigma$. Does there exist an outgoing original side of sign $\\sigma$ at the same wall data, unique up to equality for all sufficiently small $q>0$ among all original sides with those parameters?\n\nBoth sides should obey $|\\pi_z|\\to\\infty$ and $(-\\lambda_2)^3/q^2\\to9c(0)/(2a^2)$. For each side of sign $\\epsilon$, write $v$ for the configuration projection of $X_H$, and let $N(x,v)$ be any real speed function satisfying $N(x,rv)=|r|N(x,v)$, $N((-a,0),(1,-a))>0$, and continuity at $((-a,0),\\epsilon(1,-a))$. Is the limit of $v/N((w,z),v)$ equal to $\\epsilon(1,-a)/N((-a,0),(1,-a))$? In particular the limiting tangential wall covector is $-p\\,dw$.\n\nSpecify the matching by the signed canonical lift $x=\\lambda_1$, $\\lambda_2=-u^2$, $P=-2u(-\\pi_w+\\lambda_1\\pi_z)$. Away from $u=0$, let $\\Phi$ map the lifted variables back to the original phase space, with $y=-u^2$, $r=-P/(2u)$ and\n$$\n\\Phi((x,u),(p_1,P))=((-x-y,xy),((yr-xp_1)/(x-y),(r-p_1)/(x-y))).\n$$\nUse the smooth extension near $x=a,u=0$ of the rescaled Hamiltonian\n$$\nK=\\frac{u^2(p_1^2/2+c(x)/x-E(x+u^2))+c(-u^2)-P^2/8}{x+u^2}.\n$$\nFor each $P_0$ satisfying $P_0^2=8c(0)$, does there exist a lifted solution $\\gamma(\\tau)$ on $(-b,b)$ of $\\gamma'=X_K(\\gamma)$, $b>0$, with $\\gamma(0)=((a,0),(p,P_0))$, $x>0$, $K=0$, $xE-p_1^2/2-c(x)/x=J$, and $u'(0)=-P_0/(4a)\\ne0$? Its clock $C(\\tau)=\\int_0^\\tau u(v)^2\\,dv$ should have derivative $u(\\tau)^2$, be strictly increasing on $[-b,b]$, satisfy $C(-b)<0<C(b)$, and admit a continuous inverse $S:(C(-b),C(b))\\to(-b,b)$ with $S(0)=0$. At nonzero physical time $t$ in this interval, $\\Phi(\\gamma(S(t)))$ should solve the original Hamiltonian equations with levels $E,J$, approach the same limiting configuration and tangential momentum, and satisfy $u(S(t))\\pi_z(t)\\to-P_0/(2a)$ as $t\\to0$ through nonzero times.\n\nFor sufficiently small $q>0$, require $t=-\\sigma q$ to lie in the clock domain, $S(t)\\in(-b,b)$, $-\\sigma S(t)>0$, $u(S(t))\\ne0$, and $S'(t)=1/u(S(t))^2$. The incoming and outgoing germs must equal $\\Phi(\\gamma(S(-\\sigma q)))$ and $\\Phi(\\gamma(S(\\sigma q)))$ respectively for all sufficiently small $q>0$, for each choice of $P_0$. The clock should satisfy $C(\\tau)/\\tau^3\\to c(0)/(6a^2)$ as nonzero $\\tau\\to0$.",
+          "title": "Bolsinov–Konyaev–Matveev Problem 16 on local reflection at the lower zero eigenvalue",
+          "value": "The local matching determines whether a trajectory can leave the singular wall with the incoming conserved levels and tangential covector. Its physical-time asymptotics quantify the cusp in the smaller eigenvalue and the divergence of the original normal momentum."
+        },
+        "zh": {
+          "statement": "每条这样的轨线在较小特征值抵达零时是否发生局部反射？具体采用以下局部释义。是否存在有限的 $T=\\sup I$ 以及 $a>0$、$p\\in\\mathbb R$，使 $t\\uparrow T$ 时 $\\lambda_1\\to a$、$\\lambda_2\\to0$、$p_1=-\\pi_w+\\lambda_2\\pi_z\\to p$，且 $p^2/2+c(a)/a=aE-J$？\n\n设 $\\epsilon\\in\\{1,-1\\}$。称相曲线萌芽 $\\zeta(q)$ 为边界数据 $(a,p)$、水平值 $(E,J)$、符号 $\\epsilon$ 的原坐标侧，如果充分小的 $q>0$ 上 $z\\ne0$、$\\zeta'=\\epsilon X_H(\\zeta)$、$H(\\zeta)=E$、$F(\\zeta)=J$，且 $q\\downarrow0$ 时 $((w,z),\\pi_w)\\to((-a,0),-p)$。入射萌芽 $\\eta(T-q)$ 应是符号 $-\\sigma$ 的原坐标侧。是否存在符号 $\\sigma$、相同边界数据及水平值的出射原坐标侧，并且在所有满足这些条件的原坐标侧中，对充分小的 $q>0$ 唯一？\n\n两侧均应满足 $|\\pi_z|\\to\\infty$ 和 $(-\\lambda_2)^3/q^2\\to9c(0)/(2a^2)$。对符号 $\\epsilon$ 的一侧，记 $v$ 为 $X_H$ 的构型投影速度。取任意实值速度函数 $N(x,v)$，满足 $N(x,rv)=|r|N(x,v)$、$N((-a,0),(1,-a))>0$，且在 $((-a,0),\\epsilon(1,-a))$ 连续。$v/N((w,z),v)$ 的极限是否为 $\\epsilon(1,-a)/N((-a,0),(1,-a))$？边界处的极限切向余向量为 $-p\\,dw$。\n\n采用带符号的正则提升 $x=\\lambda_1$、$\\lambda_2=-u^2$、$P=-2u(-\\pi_w+\\lambda_1\\pi_z)$。当 $u\\ne0$ 时，令 $y=-u^2$、$r=-P/(2u)$，回到原相空间的映射为\n$$\n\\Phi((x,u),(p_1,P))=((-x-y,xy),((yr-xp_1)/(x-y),(r-p_1)/(x-y))).\n$$\n采用在 $x=a,u=0$ 附近光滑延拓的重标 Hamilton 量\n$$\nK=\\frac{u^2(p_1^2/2+c(x)/x-E(x+u^2))+c(-u^2)-P^2/8}{x+u^2}.\n$$\n对每个满足 $P_0^2=8c(0)$ 的 $P_0$，是否存在 $(-b,b)$ 上的提升解 $\\gamma(\\tau)$，其中 $b>0$、$\\gamma'=X_K(\\gamma)$、$\\gamma(0)=((a,0),(p,P_0))$，并有 $x>0$、$K=0$、$xE-p_1^2/2-c(x)/x=J$ 以及 $u'(0)=-P_0/(4a)\\ne0$？其时钟 $C(\\tau)=\\int_0^\\tau u(v)^2\\,dv$ 应满足导数为 $u(\\tau)^2$、在 $[-b,b]$ 上严格递增、$C(-b)<0<C(b)$，并有连续逆函数 $S:(C(-b),C(b))\\to(-b,b)$，$S(0)=0$。对该区间内任意非零原时间 $t$，$\\Phi(\\gamma(S(t)))$ 应满足原 Hamilton 方程及水平值 $E,J$，趋于相同的构型与切向动量，并在非零 $t\\to0$ 时有 $u(S(t))\\pi_z(t)\\to-P_0/(2a)$。\n\n对充分小的 $q>0$，要求 $t=-\\sigma q$ 在时钟定义域内，$S(t)\\in(-b,b)$、$-\\sigma S(t)>0$、$u(S(t))\\ne0$，并满足 $S'(t)=1/u(S(t))^2$。对每种 $P_0$ 选择，入射和出射萌芽在充分小的 $q>0$ 时分别等于 $\\Phi(\\gamma(S(-\\sigma q)))$ 与 $\\Phi(\\gamma(S(\\sigma q)))$。非零 $\\tau\\to0$ 时还应有 $C(\\tau)/\\tau^3\\to c(0)/(6a^2)$。",
+          "title": "Bolsinov–Konyaev–Matveev 第 16 题：较小特征值为零处的局部反射",
+          "value": "局部匹配判定轨线能否带着入射时的守恒值和切向余向量离开奇异边界。原时间下的渐近式定量刻画较小特征值的尖点和原法向动量的发散。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexey V. Bolsinov",
+          "Andrey Yu. Konyaev",
+          "Vladimir S. Matveev"
+        ],
+        "locator": "§4.3, real case, Problem 16, p. 32, “What happens when the solution hits the border λ₂ = 0? The conjecture is that it reflects, like in billiards.”",
+        "path": "README.md",
+        "prior_credit": "Alexey V. Bolsinov, Andrey Yu. Konyaev, and Vladimir S. Matveev posed Problem 16 and conjectured billiard-like reflection. TrureTuring contributors proved the registered local reflection theorem under cofinal lower-root approach in the original real Hamiltonian domain, in D5.S3.Geometry.Nijenhuis.OriginalInput.problem16_real at 5f1bb01d92f79c036c93b564d2a7931573620ef4. The fixed theorem allows every real monic quintic with positive constant term.",
+        "revision": "aaab017cf43ba00e9af34357eaa1dab611c1a2e3",
+        "sha256": "e4e9f1cd6185757f09f5d4966ab4279dda3609cef0a4f6a2238174979beee143"
+      },
+      "state": "preparing",
+      "target_digest": "444f9fa3528c0315ecdda3e0a619cd069f6fc1579c1b5ebb96ac848d9ce4e3e5"
+    }
+  }
 }
